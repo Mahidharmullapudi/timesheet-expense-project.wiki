@@ -1,3 +1,5 @@
+
+***
 ## IntelliJ project setup
 
 Create an IntelliJ - new Spring Initializr project and add required Spring-dependencies.
