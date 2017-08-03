@@ -1,6 +1,6 @@
-# Timesheet&Expenses Application
+## Timesheet&Expenses Application
 
-Role based application to maintain time sheets and expenses of the users and their submission and reviewal process. Based on the user rights every user is given certain functionality to submit their Timesheets and expenses for a selected week. An authorized reviewer can approve/disapprove the timesheets or expenses for the week.
+Role based application to maintain time sheets and expenses of the users and their submission and reviewal process. Based on the user rights every user is given certain functionality to submit their timesheets and expenses for a selected week. An authorized reviewer can approve/disapprove the timesheets or expenses for the week.
 
 ## Technologies
 
