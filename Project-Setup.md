@@ -29,3 +29,9 @@ Create a directory **webapp** under _src/main_ where we maintain WEB-INF/jsp.
 `spring.mvc.view.prefix = /WEB-INF/jsp/`
 `spring.mvc.view.suffix = .jsp`
 `server.contextPath=/timesheetApp`
+
+## Spring Boot Run Configuration
+
+Select edit configurations and then select Maven project.
+Then the ide pre-populates the package information that it runs, enter spring-boot:run in the terminal parameter field.
+This ensures that the maven will run it using the given configuration for Spring Boot application.
